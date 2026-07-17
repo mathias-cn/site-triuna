@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Triuna Barbearia — cortes, barba e cuidado masculino. Agende seu horário com Gian ou Thiago pelo Booksy."
+    />
+    <meta name="theme-color" content="#DACDC4" />
+    <title>Triuna Barbearia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/logo-triuna.png" type="image/png" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand-mark" href="#topo" translate="no">
+          Triu<span class="na">na</span>
+        </a>
+        <nav aria-label="Principal">
+          <ul class="nav-links">
+            <li><a href="#barbeiros">Barbeiros</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+          </ul>
+        </nav>
+        <a class="nav-cta" href="#barbeiros">Agendar</a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="topo" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/hero-placeholder.png"
+            alt=""
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-copy">
+          <div class="hero-rings" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="hero-inner">
+            <h1 id="hero-title">
+              Corte com presença.<br />
+              Agende o seu.
+            </h1>
+            <p class="hero-lead">
+              Atendimento personalizado com barbeiros que entendem o seu estilo.
+              Escolha o profissional e reserve pelo Booksy.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#barbeiros">Agendar horário</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section barbers" id="barbeiros" aria-labelledby="barbeiros-title">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Agendamento</span>
+            <h2 id="barbeiros-title">Escolha seu barbeiro</h2>
+            <p>
+              Confira os serviços da casa e agende direto no Booksy com Gian ou
+              Thiago. Os preços aparecem no agendamento.
+            </p>
+          </header>
+
+          <div class="services reveal">
+            <h3>Serviços</h3>
+            <ul class="services-list">
+              <li><span class="services-num" aria-hidden="true">01</span> Corte</li>
+              <li><span class="services-num" aria-hidden="true">02</span> Barba</li>
+              <li><span class="services-num" aria-hidden="true">03</span> Sobrancelha</li>
+              <li><span class="services-num" aria-hidden="true">04</span> Hidratação</li>
+              <li>
+                <span class="services-num" aria-hidden="true">05</span> Pacote
+                quinzenal de 2 cortes
+              </li>
+            </ul>
+          </div>
+
+          <div class="barber-grid">
+            <article class="barber reveal">
+              <div class="barber-photo">
+                <img
+                  src="assets/barbeiro-gian.jpg"
+                  alt="Gian"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                />
+              </div>
+              <div class="barber-body">
+                <h3 translate="no">Gian</h3>
+                <p class="barber-specialty">Barba e tesoura</p>
+                <a
+                  class="btn btn-primary"
+                  href="#booksy-gian"
+                  data-booksy="gian"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Agendar com Gian
+                </a>
+              </div>
+            </article>
+
+            <article class="barber reveal">
+              <div class="barber-photo">
+                <img
+                  src="assets/barbeiro-thiago.jpg"
+                  alt="Thiago"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                />
+              </div>
+              <div class="barber-body">
+                <h3 translate="no">Thiago</h3>
+                <p class="barber-specialty">Tesoura e degradê</p>
+                <a
+                  class="btn btn-primary"
+                  href="#booksy-thiago"
+                  data-booksy="thiago"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Agendar com Thiago
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="sobre" aria-labelledby="sobre-title">
+        <div class="wrap about-grid">
+          <header class="section-head reveal">
+            <span class="eyebrow">A casa</span>
+            <h2 id="sobre-title">Sobre a Triuna</h2>
+          </header>
+          <div class="about-copy reveal">
+            <div class="about-rule" aria-hidden="true"></div>
+            <p>
+              A Triuna Barbearia é um espaço de cuidado masculino com atendimento
+              personalizado — do corte clássico ao acabamento que define o
+              visual. Aqui o ritmo é o seu: escolha o barbeiro, o serviço e o
+              horário que combinam com você.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section location"
+        id="localizacao"
+        aria-labelledby="localizacao-title"
+      >
+        <div class="wrap location-grid">
+          <div class="reveal">
+            <header class="section-head">
+              <span class="eyebrow">Onde estamos</span>
+              <h2 id="localizacao-title">Localização e horários</h2>
+            </header>
+            <p class="address-placeholder">
+              <!-- TODO: endereço real -->
+              [Endereço] — atualize este texto e o link do Maps.
+            </p>
+            <div class="contact-stack">
+              <a
+                href="#maps-placeholder"
+                data-maps
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                Ver no Google Maps
+              </a>
+              <a
+                href="https://www.instagram.com/triunabarbearia/"
+                target="_blank"
+                rel="noopener noreferrer"
+                translate="no"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                @triunabarbearia
+              </a>
+              <a
+                href="https://wa.me/5500000000000"
+                data-whatsapp
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M20 11.5A8.5 8.5 0 0 1 7.2 18L4 20l1.1-3.1A8.5 8.5 0 1 1 20 11.5Z" />
+                  <path d="M9.5 9.5c.4 1.6 1.8 3.2 3.4 3.8l.9-.9a1 1 0 0 1 1-.2c.5.2 1.4.5 1.6.6a1 1 0 0 1 .6 1.2 3.5 3.5 0 0 1-1.6 1.8c-.8.4-1.8.2-3.2-.4-2.2-1-4-2.8-5-5-.8-1.6-.6-2.6-.2-3.4A3.5 3.5 0 0 1 9.4 6a1 1 0 0 1 1.2.6c.1.2.4 1.1.6 1.6a1 1 0 0 1-.2 1l-.9.9Z" />
+                </svg>
+                WhatsApp — dúvidas
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="eyebrow hours-title">Funcionamento</h3>
+            <ul class="hours">
+              <li><span>Segunda</span><span>09:00–20:00</span></li>
+              <li><span>Terça</span><span>09:00–20:00</span></li>
+              <li><span>Quarta</span><span>09:00–20:00</span></li>
+              <li><span>Quinta</span><span>09:00–20:00</span></li>
+              <li><span>Sexta</span><span>09:00–20:00</span></li>
+              <li><span>Sábado</span><span>09:00–17:00</span></li>
+              <li><span>Domingo</span><span>09:00–20:00</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span class="footer-brand" translate="no">Triu<span class="na">na</span> Barbearia</span>
+        <p>© <span data-year></span> Triuna Barbearia</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
