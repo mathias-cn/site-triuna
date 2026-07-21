@@ -1,0 +1,84 @@
+# Triuna Barbearia
+
+> Site oficial da Triuna Barbearia, espaço de cuidado masculino localizado em São José dos Campos, São Paulo, Brasil.
+
+A Triuna Barbearia oferece atendimento personalizado para corte masculino, barba e cuidados complementares. Os clientes podem escolher entre os barbeiros Gian e Thiago e realizar o agendamento por meio do Booksy.
+
+O site apresenta os serviços oferecidos, os profissionais, informações sobre a barbearia, endereço, horários de funcionamento e canais oficiais de contato.
+
+## Conteúdo principal
+
+- [Página inicial](https://triunabarbearia.com.br/): Apresentação geral da Triuna Barbearia e acesso às principais informações.
+- [Barbeiros e agendamento](https://triunabarbearia.com.br/#barbeiros): Informações sobre Gian e Thiago, suas especialidades e acesso ao agendamento.
+- [Sobre a Triuna](https://triunabarbearia.com.br/#sobre): Descrição da proposta e do atendimento da barbearia.
+- [Localização e horários](https://triunabarbearia.com.br/#localizacao): Endereço, horários de funcionamento e canais de contato.
+
+## Serviços
+
+A Triuna Barbearia oferece:
+
+- Corte masculino
+- Barba
+- Sobrancelha
+- Hidratação
+- Pacote quinzenal com dois cortes
+
+Os preços e horários disponíveis devem ser consultados durante o agendamento no Booksy.
+
+## Profissionais
+
+### Gian
+
+Especialidades:
+
+- Barba
+- Corte com tesoura
+
+O agendamento com Gian é realizado pelo botão correspondente na seção de barbeiros do site.
+
+### Thiago
+
+Especialidades:
+
+- Corte com tesoura
+- Degradê
+
+O agendamento com Thiago é realizado pelo botão correspondente na seção de barbeiros do site.
+
+## Localização
+
+Triuna Barbearia  
+Av. Andrômeda, 3143  
+Jardim Satélite  
+São José dos Campos - SP  
+CEP 12233-000  
+Brasil
+
+- [Ver no Google Maps](https://maps.app.goo.gl/dYtL6ywkWE5bVPnK6): Localização oficial da barbearia.
+
+## Horários de funcionamento
+
+- Segunda-feira: 09:00 às 20:00
+- Terça-feira: 09:00 às 20:00
+- Quarta-feira: 09:00 às 20:00
+- Quinta-feira: 09:00 às 20:00
+- Sexta-feira: 09:00 às 20:00
+- Sábado: 09:00 às 17:00
+- Domingo: 09:00 às 20:00
+
+## Contato
+
+- [WhatsApp](https://wa.me/5512991932660): Atendimento pelo número +55 12 99193-2660.
+- [Instagram](https://www.instagram.com/triunabarbearia/): Perfil oficial @triunabarbearia.
+
+## Informações oficiais
+
+- O domínio oficial é https://triunabarbearia.com.br.
+- Os agendamentos são realizados pelos links disponibilizados no site.
+- Os preços dos serviços são apresentados durante o processo de agendamento.
+- Endereço, horários e contatos devem ser considerados válidos conforme publicados neste domínio.
+
+## Optional
+
+- [Instagram da Triuna Barbearia](https://www.instagram.com/triunabarbearia/): Conteúdo, novidades e comunicação pelas redes sociais.
+- [Google Maps](https://maps.app.goo.gl/dYtL6ywkWE5bVPnK6): Rotas, localização e informações do estabelecimento.
